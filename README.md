@@ -12,6 +12,7 @@
 | [0136-single-number](https://github.com/The-Lightning555/DSA-Practice/tree/master/0136-single-number) |
 | [0283-move-zeroes](https://github.com/The-Lightning555/DSA-Practice/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/The-Lightning555/DSA-Practice/tree/master/0485-max-consecutive-ones) |
+| [1480-running-sum-of-1d-array](https://github.com/The-Lightning555/DSA-Practice/tree/master/1480-running-sum-of-1d-array) |
 | [1929-concatenation-of-array](https://github.com/The-Lightning555/DSA-Practice/tree/master/1929-concatenation-of-array) |
 ## Binary Search
 |  |
@@ -48,4 +49,8 @@
 |  |
 | ------- |
 | [1929-concatenation-of-array](https://github.com/The-Lightning555/DSA-Practice/tree/master/1929-concatenation-of-array) |
+## Prefix Sum
+|  |
+| ------- |
+| [1480-running-sum-of-1d-array](https://github.com/The-Lightning555/DSA-Practice/tree/master/1480-running-sum-of-1d-array) |
 <!---LeetCode Topics End-->
