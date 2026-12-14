@@ -12,6 +12,7 @@
 | [0136-single-number](https://github.com/The-Lightning555/DSA-Practice/tree/master/0136-single-number) |
 | [0283-move-zeroes](https://github.com/The-Lightning555/DSA-Practice/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/The-Lightning555/DSA-Practice/tree/master/0485-max-consecutive-ones) |
+| [1929-concatenation-of-array](https://github.com/The-Lightning555/DSA-Practice/tree/master/1929-concatenation-of-array) |
 ## Binary Search
 |  |
 | ------- |
@@ -43,4 +44,8 @@
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/The-Lightning555/DSA-Practice/tree/master/0075-sort-colors) |
+## Simulation
+|  |
+| ------- |
+| [1929-concatenation-of-array](https://github.com/The-Lightning555/DSA-Practice/tree/master/1929-concatenation-of-array) |
 <!---LeetCode Topics End-->
