@@ -29,6 +29,7 @@
 |  |
 | ------- |
 | [0136-single-number](https://github.com/The-Lightning555/DSA-Practice/tree/master/0136-single-number) |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/The-Lightning555/DSA-Practice/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Hash Table
 |  |
 | ------- |
@@ -58,6 +59,7 @@
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/The-Lightning555/DSA-Practice/tree/master/0412-fizz-buzz) |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/The-Lightning555/DSA-Practice/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## String
 |  |
 | ------- |
