@@ -30,6 +30,7 @@
 | [0075-sort-colors](https://github.com/The-Lightning555/DSA-Practice/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/The-Lightning555/DSA-Practice/tree/master/0088-merge-sorted-array) |
 | [0283-move-zeroes](https://github.com/The-Lightning555/DSA-Practice/tree/master/0283-move-zeroes) |
+| [0876-middle-of-the-linked-list](https://github.com/The-Lightning555/DSA-Practice/tree/master/0876-middle-of-the-linked-list) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -74,4 +75,8 @@
 |  |
 | ------- |
 | [1672-richest-customer-wealth](https://github.com/The-Lightning555/DSA-Practice/tree/master/1672-richest-customer-wealth) |
+## Linked List
+|  |
+| ------- |
+| [0876-middle-of-the-linked-list](https://github.com/The-Lightning555/DSA-Practice/tree/master/0876-middle-of-the-linked-list) |
 <!---LeetCode Topics End-->
